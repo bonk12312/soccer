@@ -8,7 +8,7 @@ export default function PredictionForm() {
 
   const handleRedirect = () => {
     if (homeScore && awayScore) {
-      const tweetText = `@soccer_gamble Arsenal ${homeScore} - ${awayScore} Chelsea`;
+      const tweetText = `@soccergamble_ Arsenal ${homeScore} - ${awayScore} Chelsea`;
       const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(tweetText)}`;
       window.open(twitterUrl, '_blank');
     }

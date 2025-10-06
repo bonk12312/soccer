@@ -27,7 +27,7 @@ export default function Hero() {
           </p>
 
           <motion.a
-            href="https://twitter.com/soccer_gamble"
+            href="https://x.com/soccergamble_"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}

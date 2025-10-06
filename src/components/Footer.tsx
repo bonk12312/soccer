@@ -20,7 +20,7 @@ export default function Footer() {
               Privacy Policy
             </a>
             <a
-              href="https://twitter.com/soccer_gamble"
+              href="https://x.com/soccergamble_"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 hover:text-cyan-400 transition-colors"

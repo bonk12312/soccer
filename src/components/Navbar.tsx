@@ -27,7 +27,7 @@ export default function Navbar() {
             How It Works
           </a>
           <a
-            href="https://twitter.com/soccer_gamble"
+            href="https://twitter.com/soccergamble_"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-gradient-to-r from-cyan-500 to-blue-600 px-6 py-2 rounded-full text-white font-semibold hover:shadow-lg hover:shadow-cyan-500/50 transition-all"

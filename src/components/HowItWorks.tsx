@@ -4,7 +4,7 @@ import { AtSign, MessageSquare, Trophy } from 'lucide-react';
 const steps = [
   {
     icon: AtSign,
-    title: 'Tag @soccer_gamble on X',
+    title: 'Tag @soccergamble_ on X',
     description: 'Mention our account in your post to enter your prediction',
   },
   {
